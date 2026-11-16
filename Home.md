@@ -13,3 +13,14 @@ https://tesseract-ocr.github.io/tessdoc/AddOns
 
 <img width="636" height="351" alt="image" src="https://github.com/user-attachments/assets/3ad05842-335c-4e38-990b-ff49809575a2" />
 
+hese wiki pages are no longer maintained.
+
+All pages were moved to [tesseract-ocr/tessdoc](https://github.com/tesseract-ocr/tessdoc).
+
+The latest documentation is available at https://tesseract-ocr.github.io/.
+
+Please find this page in its new home: https://tesseract-ocr.github.io/tessdoc/AddOns
+
+Old wiki - no longer maintained. The pages were [moved](https://github.com/tesseract-ocr/tessdoc), see the [new documentation](https://tesseract-ocr.github.io/).
+
+https://tesseract-ocr.github.io/tessapi/5.x/
