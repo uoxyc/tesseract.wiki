@@ -19,6 +19,8 @@ All pages were moved to [tesseract-ocr/tessdoc](https://github.com/tesseract-ocr
 
 The latest documentation is available at https://tesseract-ocr.github.io/.
 
+https://github.com/tesseract-ocr/tesseract/wiki/AddOns
+
 Please find this page in its new home: https://tesseract-ocr.github.io/tessdoc/AddOns
 
 Old wiki - no longer maintained. The pages were [moved](https://github.com/tesseract-ocr/tessdoc), see the [new documentation](https://tesseract-ocr.github.io/).
